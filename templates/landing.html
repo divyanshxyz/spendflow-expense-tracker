@@ -21,7 +21,7 @@
             </p>
             <div class="hero-actions">
                 <a href="{{ url_for('register') }}" class="btn-primary">Create free account</a>
-                <a href="#" class="btn-secondary">See how it works</a>
+                <a href="#" class="btn-secondary" id="how-it-works-btn">See how it works</a>
             </div>
         </div>
         <div class="hero-visual">
@@ -101,4 +101,20 @@
     </div>
 </section>
 
+{% endblock %}
+
+{% block scripts %}
+<div class="modal-overlay" id="video-modal">
+    <div class="modal-container">
+        <button class="modal-close" id="modal-close-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <div class="modal-video-wrapper">
+            <iframe id="modal-video" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+</div>
 {% endblock %}
